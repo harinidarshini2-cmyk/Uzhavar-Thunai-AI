@@ -13,7 +13,7 @@ Rather than simply providing information, the platform focuses on helping farmer
 
 To bridge the gap between farmers and agricultural decision-making through intelligent technology, accessible information and transparent insights.
 
-## 🎯 Problem We Address
+## 🎯 Problem 
 
 Farmers often face challenges such as:
 
